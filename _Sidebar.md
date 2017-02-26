@@ -7,6 +7,7 @@
 
 #### Migration Tool
 * [Migration to 0.5.0](Migration-to-0.5.0)
+* [Migration to 0.4.0](Migration-to-0.4.0)
 
 #### Technical Document
 * [Operational Transformation](Operational-Transformation)
