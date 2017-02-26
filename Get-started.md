@@ -1,7 +1,7 @@
 Get started (Run from source code)
 ===
 
-We have the official docker, please refer [docker hackmd](https://github.com/hackmdio/docker-hackmd).
+> We have the official docker, please refer [docker hackmd](https://github.com/hackmdio/docker-hackmd).
 
 1. Download a release and unzip or clone into a directory
 2. Enter the directory and type `bin/setup`, which will install npm dependencies and create configs. The setup script is written in Bash, you would need bash as a prerequisite.
