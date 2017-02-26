@@ -1,3 +1,2 @@
-
-### About Project
+**About Project**
 * [Project-Structure](Project-Structure)
