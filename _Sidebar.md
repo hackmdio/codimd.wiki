@@ -1,4 +1,5 @@
 #### About Project
+* [Get Started](Get-started)
 * [Release Notes](Release-Notes)
 * [Server Requirement and Browser suppoort](Project-Requirement-and-Environment)
 * [Project Structure](Project-Structure)
