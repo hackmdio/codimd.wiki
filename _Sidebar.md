@@ -1,5 +1,6 @@
 #### About Project
 * [Get Started](Get-started)
+* [Heroku Deployment](Heroku-Deployment)
 * [Release Notes](Release-Notes)
 * [Server Requirement and Browser suppoort](Project-Requirement-and-Environment)
 * [Project Structure](Project-Structure)
