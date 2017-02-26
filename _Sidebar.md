@@ -1,5 +1,6 @@
 #### About Project
 * [Release Notes](Release-Notes)
+* [Server Requirement and Browser suppoort](Project-Requirement-and-Environment)
 * [Project Structure](Project-Structure)
 * [Environment Variables](Environment-Variables)
 * [Configuration Files and Settings](Configuration-Files-and-Application-Settings)
