@@ -2,7 +2,8 @@
 * [Project Structure](Project-Structure)
 * [Environment Variables](Environment-Variables)
 * [Configuration Files and Settings](Configuration-Files-and-Application-Settings)
+* [Third party integration oauth callback urls](Third-party-integration-oauth-callback-urls)
 
 #### Technical Document
-**0.3.2**
+
 * [Operational Transformation](Operational-Transformation)
