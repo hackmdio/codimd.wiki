@@ -1,6 +1,6 @@
 Welcome to the hackmd wiki. Please refer to the sidebar (on the right) for details.
 
-Table of Contents
+###Table of Contents
 
 #### About Project
 * [Get Started](Get-started)
