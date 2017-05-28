@@ -19,3 +19,6 @@ Welcome to the hackmd wiki. Please refer to the sidebar (on the right) for detai
 
 #### Technical Document
 * [Operational Transformation](Operational-Transformation)
+
+#### Tips and Tricks
+* [[Slide Options]]
