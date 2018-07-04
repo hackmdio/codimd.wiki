@@ -1,4 +1,4 @@
-Welcome to the hackmd wiki. Please refer to the sidebar (on the right) for details.
+Welcome to the CodiMD wiki. Please refer to the sidebar (on the right) for details.
 
 ### Table of Contents
 
@@ -11,7 +11,6 @@ Welcome to the hackmd wiki. Please refer to the sidebar (on the right) for detai
 * [Environment Variables](Environment-Variables)
 * [Configuration Files and Settings](Configuration-Files-and-Application-Settings)
 * [Third party integration oauth callback urls](Third-party-integration-oauth-callback-urls)
-* [Roadmap](Roadmap)
 
 #### Migration Tool
 * [Migration to 0.5.0](Migration-to-0.5.0)
