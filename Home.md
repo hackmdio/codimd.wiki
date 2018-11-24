@@ -4,6 +4,7 @@ Welcome to the CodiMD wiki. Please refer to the sidebar (on the right) for detai
 
 #### About Project
 * [Get Started](Get-started)
+* [Public CodiMD instances](https://github.com/hackmdio/codimd/wiki/CodiMD-Instances)
 * [Heroku Deployment](Heroku-Deployment)
 * [Release Notes](Release-Notes)
 * [Server Requirement and Browser suppoort](Project-Requirement-and-Environment)
