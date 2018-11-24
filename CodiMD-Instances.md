@@ -11,6 +11,7 @@
 * [pad.coletivos.org](https://pad.coletivos.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.coletivos.org)
 * [pad.snopyta.org](https://pad.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.snopyta.org)
 * [pad.libreho.st](https://pad.libreho.st/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.libreho.st/)
+* [pad.lamyne.org](https://pad.lamyne.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.lamyne.org/)
 
 ### Running with an incorrect/self signed SSL certificate:
 
