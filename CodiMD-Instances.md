@@ -1,6 +1,6 @@
 # Public CodiMD instances
 
-## Offical instances
+## Official instances
 * [demo.codimd.org](https://demo.codimd.org/)
 
 ## List of public CodiMD instances
