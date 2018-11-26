@@ -7,9 +7,16 @@
 
 ### SSL Enabled (Secure Data Transfer):
 
-* [pad.lain.haus](https://pad.lain.haus/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.lain.haus)
-* [pad.coletivos.org](https://pad.coletivos.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.coletivos.org)
-* [pad.snopyta.org](https://pad.snopyta.org/) - Issuer: Let's Encrypt [Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.snopyta.org)
+* [hack.allmende.io](https://hack.allmende.io/)  
+  Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=hack.allmende.io)
+* [pad.coletivos.org](https://pad.coletivos.org/)  
+  Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.coletivos.org)
+* [pad.degrowth.net](https://pad.degrowth.net/)  
+  Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.degrowth.net)
+* [pad.lain.haus](https://pad.lain.haus/)  
+  Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.lain.haus)
+* [pad.snopyta.org](https://pad.snopyta.org/)  
+  Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.snopyta.org)
 
 ### Running with an incorrect/self signed SSL certificate:
 
