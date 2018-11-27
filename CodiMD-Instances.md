@@ -18,6 +18,8 @@ Note: Please add new instances on the bottom so that every user can see how old 
   Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.lain.haus)
 * [pad.snopyta.org](https://pad.snopyta.org/)  
   Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=pad.snopyta.org)
+* [docutopia.tupale.co](https://docutopia.tupale.co/)  
+  Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=docutopia.tupale.co)
 
 ### Running with an incorrect/self signed SSL certificate:
 
