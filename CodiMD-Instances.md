@@ -1,13 +1,11 @@
 # Public CodiMD instances
 
-## Official instances
-* [demo.codimd.org](https://demo.codimd.org/)
-
 ## List of public CodiMD instances
 
 ### SSL Enabled (Secure Data Transfer):
 Note: Please add new instances on the bottom so that every user can see how old and how long an instance is listed here.
 
+* [demo.codimd.org](https://demo.codimd.org/)
 * [hack.allmende.io](https://hack.allmende.io/)  
   Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=hack.allmende.io)
 * [pad.coletivos.org](https://pad.coletivos.org/)  
