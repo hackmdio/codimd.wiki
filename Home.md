@@ -11,8 +11,5 @@ Welcome to the CodiMD wiki. Please refer to the sidebar (on the right) for detai
 * [Configuration Files and Settings](Configuration-Files-and-Application-Settings)
 * [Third party integration oauth callback urls](Third-party-integration-oauth-callback-urls)
 
-#### Technical Document
-* [Operational Transformation](Operational-Transformation)
-
 #### Tips and Tricks
 * [[Slide Options]]
