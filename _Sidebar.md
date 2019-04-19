@@ -9,9 +9,5 @@
 * [Configuration Files and Settings](Configuration-Files-and-Application-Settings)
 * [Third party integration oauth callback urls](Third-party-integration-oauth-callback-urls)
 
-#### Migration Tool
-* [Migration to 0.5.0](Migration-to-0.5.0)
-* [Migration to 0.4.0](Migration-to-0.4.0)
-
 #### Technical Document
 * [Operational Transformation](Operational-Transformation)
