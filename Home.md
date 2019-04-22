@@ -9,6 +9,3 @@ Welcome to the CodiMD wiki. Please refer to the sidebar (on the right) for detai
 * [Project Structure](Project-Structure)
 * [Environment Variables](Environment-Variables)
 * [Configuration Files and Settings](Configuration-Files-and-Application-Settings)
-
-#### Tips and Tricks
-* [[Slide Options]]
