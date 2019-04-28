@@ -1,4 +1,4 @@
-You can find all documentation here:
+You would find all documentation here:
 - [CodiMD Documentation](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-documentation)
 
 Or follow below table of contents:
@@ -8,53 +8,53 @@ Deployment
 If you want to spin up an instance and start using immediately, refer to below guides.
 If you want to contribute to the project, start with [manual deployment].
 
-- [Docker Deployment](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-docker-deployment)
-- [Heroku One Click Deployment](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-heroku-deployment)
-- [Kubernetes Helm Deployment](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-kubernetes-deployment)
+- [Docker Deployment](/s/codimd-docker-deployment)
+- [Heroku One Click Deployment](/s/codimd-heroku-deployment)
+- [Kubernetes Helm Deployment](/s/codimd-kubernetes-deployment)
 
 Configuration
 ---
-You can configure CodiMD either with the [config file](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-config-json-file) `.config.json` or with
-[environment variables](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-config-environment-variable).
 
-Environment variables overwrites `.config.json` , which overwrites default settings in `./lib/config/default.js`.
-
-See the detailed config precedence here: [`.lib/config/index.js#37`](https://github.com/hackmdio/codimd/blob/develop/lib/config/index.js#L37).
+CodiMD is highly customizable, learn about all configuration options of networking, security, performance, resources, privilege, privacy, image storage, and authentication in [CodiMD Configuration](/s/codimd-configuration).
 
 - ### Overview
-    - [Configuring CodiMD with `config.json`](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-config-json-file)
-    - [Configuring CodiMD with Environment Variables](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-config-environment-variable)
+    - [CodiMD Configuration](/s/codimd-configuration)
 
-- ### Authentication
+- ### Authentication Guides
     - #### Single Sign-On
-        - [Active Directory (LDAP)](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-auth-active-directory)
-        - [SAML](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-auth-saml)
-        - [SAML - OneLogin as example](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-auth-saml-onelogin)
+        - [SAML](/s/codimd-auth-saml)
+        - [SAML - OneLogin as example](/s/codimd-auth-saml-onelogin)
+        - [Active Directory (LDAP)](/s/codimd-auth-active-directory)
 
     - #### OAuth
-        - [OAuth - GitHub](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-oauth-github)
-        - [OAuth - GitLab](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-oauth-gitlab)
-        - [OAuth - Mattermost](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-oauth-mattermost)
-        - [OAuth - Nextcloud](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-oauth-nextcloud)
-        - [OAuth - Twitter](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-oauth-twitter)
-        - [OAuth - Callback URLs](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-oauth-callback-urls)
+        - [OAuth - GitHub](/s/codimd-oauth-github)
+        - [OAuth - GitLab](/s/codimd-oauth-gitlab)
+        - [OAuth - Mattermost](/s/codimd-oauth-mattermost)
+        - [OAuth - Nextcloud](/s/codimd-oauth-nextcloud)
+        - [OAuth - Twitter](/s/codimd-oauth-twitter)
+        - [OAuth - Callback URLs](/s/codimd-oauth-callback-urls)
 
 - ### Image Storage
-    - [Store Image on S3](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-image-storage-S3)
-    - [Store Image on Minio](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-image-storage-minio)
+    - [Store Image on S3](/s/codimd-image-storage-S3)
+    - [Store Image on Minio](/s/codimd-image-storage-minio)
 
 - ### Other Customization
-    - [Customize Pre-load Terms of Use or Privacy Policy](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-preload-notes)
+    - [Customize Pre-load Terms of Use or Privacy Policy](/s/codimd-preload-notes)
+
 
 Upgrading and Migration
 ---
-- [Upgrading CodiMD](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-upgrade)
-- [CodiMD Migrations and Version Changes](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-migration-and-changes)
-- [Etherpad-lite Migration Guide](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-migration-etherpad)
+- [Upgrading CodiMD](/s/codimd-upgrade)
+- [CodiMD Migrations and Version Changes](/s/codimd-migration-and-changes)
+- [Etherpad-lite Migration Guide](/s/codimd-migration-etherpad)
 
 Developer Guides
 ---
-- [CodiMD Manual Deployment](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-manual-deployment)
-- [Project Structure](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-project-structure)
-- [Webpack](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-webpack)
-- [Public CodiMD instances](https://github.com/hackmdio/codimd/wiki/CodiMD-Instances)
+Join our contributor community! Start from deploying CodiMD manually, connecting to your own database, learn about the project structure, and build your changes with the help of webpack.
+- [CodiMD Manual Deployment](/s/codimd-manual-deployment)
+- [Database Connection Guide](/s/codimd-db-connection)
+- [Project Structure](/s/codimd-project-structure)
+- [Webpack](/s/codimd-webpack)
+
+---
+###### tags: `CodiMD` `Docs`
