@@ -19,6 +19,8 @@ Note: Please add new instances on the bottom so that every user can see how old 
   Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=docutopia.tupale.co)
 * [hackmd.okfn.de](https://hackmd.okfn.de)  
   Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=hackmd.okfn.de)
+* [codimd.skrep.in](https://codimd.skrep.in)  
+  Issuer: Let's Encrypt, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=codimd.skrep.in)
 
 ### Running with an incorrect/self signed SSL certificate:
 
